@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Mtoto Wetu App",
+    "imageSrc": "projects/project.png",
+    "description": "An app built for schools to support mentally challenged children. It helps identify their needs, manage their progress, and provide the specialized education required to help them succeed.",
+    "skills": ["React", "Express", "Node","MongoDB"],
+    "demo": "https://github.com/ian-odhiambo",
+    "source": "https://github.com/ian-odhiambo"
+  },
+  {
+    "title": "Big-Fish-Gig",
+    "imageSrc": "projects/project.png",
+    "description": "We were incredibly fortunate to collaborate with a prestigious and well-known restaurant, for whom we designed a functional informational website to support their business",
+    "skills": ["React", "Express", "Node", "MongoDB"],
+    "demo": "https://github.com/ian-odhiambo",
+    "source": "https://github.com/ian-odhiambo"
+  },
+  {
+    "title": "Charity App",
+    "imageSrc": "projects/project.png",
+    "description": "This project started as 'Kickstart'—a simple dummy project created by our instructor to help us learn. However, it has since grown into a real-world tool: a digital filing system for a children's home, helping them organize the support they offer to the kids in their care..",
+    "skills": ["React", "Express", "Node","MongoDB"],
+    "demo": "https://github.com/ian-odhiambo",
+    "source": "https://github.com/ian-odhiambo"
+  }
+]
